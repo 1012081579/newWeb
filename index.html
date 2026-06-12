@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trulance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./assets/gsap.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" aria-label="Primary navigation">
+        <a class="brand interactive-text" href="#" aria-label="Trulance home">Trulance.</a>
+
+        <nav class="primary-nav" aria-label="Main">
+          <a class="interactive-text" href="#">Explore</a>
+          <a class="interactive-text" href="#">Become a saller</a>
+          <a class="interactive-text" href="#">Support</a>
+        </nav>
+
+        <div class="account-actions" aria-label="Account actions">
+          <a class="interactive-text" href="#">Log In</a>
+          <a class="join-button interactive-button" href="#">Join</a>
+        </div>
+      </header>
+
+      <main class="hero-grid">
+        <section class="intro-panel" aria-labelledby="hero-title">
+          <h1 class="hero-title" id="hero-title">
+            <span>Find the right</span>
+            <span>Free lance service,</span>
+            <span class="title-row">
+              <span class="avatar-stack" aria-label="Featured freelancers">
+                <img src="./assets/avatar-1.jpg" alt="" />
+                <img src="./assets/avatar-2.jpg" alt="" />
+                <img src="./assets/avatar-3.jpg" alt="" />
+              </span>
+              <span>Right awaw</span>
+            </span>
+          </h1>
+
+          <div class="title-rule" aria-hidden="true"></div>
+
+          <div class="mission-row">
+            <h2>Mission</h2>
+            <p>
+              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat.
+            </p>
+          </div>
+
+          <div class="service-cards" aria-label="Service highlights">
+            <a class="service-card service-card-orange interactive-button" href="#" aria-label="Explore 1500 plus services">
+              <svg class="card-bg" viewBox="0 0 323 323" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  class="card-bg-fill"
+                  d="M0 30C0 13.4315 13.4315 0 30 0H161.5H229.75C236.654 0 242.25 5.59644 242.25 12.5C242.25 19.4036 247.846 25 254.75 25H293C309.569 25 323 38.4315 323 55V293C323 309.569 309.569 323 293 323H30C13.4315 323 0 309.569 0 293V30Z"
+                />
+              </svg>
+              <img class="card-icon star-icon" src="./assets/star.svg" alt="" />
+              <div class="card-copy">
+                <strong>1500+</strong>
+                <span>Services</span>
+              </div>
+              <img class="card-arrow" src="./assets/arrow.svg" alt="" />
+            </a>
+
+            <a class="service-card service-card-gray interactive-button" href="#" aria-label="Explore 24 hour support">
+              <svg class="card-bg" viewBox="0 0 323 323" preserveAspectRatio="none" aria-hidden="true">
+                <path
+                  class="card-bg-fill"
+                  d="M0 30C0 13.4315 13.4315 0 30 0H161.5H229.75C236.654 0 242.25 5.59644 242.25 12.5C242.25 19.4036 247.846 25 254.75 25H293C309.569 25 323 38.4315 323 55V293C323 309.569 309.569 323 293 323H30C13.4315 323 0 309.569 0 293V30Z"
+                />
+              </svg>
+              <img class="card-icon badge-icon" src="./assets/exclude.svg" alt="" />
+              <div class="card-copy">
+                <strong>24/7</strong>
+                <span>Support</span>
+              </div>
+              <img class="card-arrow" src="./assets/arrow.svg" alt="" />
+            </a>
+          </div>
+        </section>
+
+        <section class="talent-panel" aria-label="Trulance talent">
+          <div class="portrait-frame">
+            <img
+              class="portrait"
+              src="./assets/subtract.png"
+              alt="Freelancer wearing a bright multicolor jacket"
+            />
+            <div class="portrait-dots" aria-hidden="true">
+              <span class="is-active"></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="stats-row" aria-label="Marketplace stats">
+            <div class="stat">
+              <strong>
+                <span class="stat-number" data-target="100">100</span><span>k+</span>
+              </strong>
+              <span>Freelances</span>
+            </div>
+            <div class="stat">
+              <strong>
+                <span class="stat-number" data-target="50">50</span><span> K+</span>
+              </strong>
+              <span>4.7 Star Review</span>
+            </div>
+          </div>
+
+          <a class="talent-cta interactive-button" href="#">
+            <span class="talent-cta-label">Explore Trulance Talent</span>
+            <img src="./assets/cta-arrow-circle.svg" alt="" />
+          </a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
